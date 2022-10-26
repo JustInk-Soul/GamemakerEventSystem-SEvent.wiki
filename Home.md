@@ -1,1 +1,5 @@
-SEvent-Wiki
+SEvent types:
+
+SEventI
+
+SEventO
